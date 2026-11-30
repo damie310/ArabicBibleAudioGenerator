@@ -1,0 +1,4 @@
+edge-tts>=7,<8
+beautifulsoup4>=4.12,<5
+lxml>=5,<7
+PyMuPDF>=1.24,<2
